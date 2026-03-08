@@ -1,4 +1,4 @@
-# AI Companion
+# Myxler
 
 A modern, client-side AI chat application built with React and Vite. This application allows you to interact with advanced AI models directly from your browser offering a clean, responsive interface.
 
@@ -42,7 +42,7 @@ A modern, client-side AI chat application built with React and Vite. This applic
 1.  **Clone the repository**
     ```bash
     git clone <repository-url>
-    cd ai-companion
+    cd myxler
     ```
 
 2.  **Install dependencies**
